@@ -1,0 +1,9 @@
+# Runtime
+PySide6-Essentials>=6.7,<7
+opencv-python-headless>=4.9,<5
+numpy>=1.26,<3
+imageio-ffmpeg>=0.5  # bundled FFmpeg binary; a system FFmpeg is used if configured
+
+# Development / tests
+pytest>=8
+pytest-qt>=4.4

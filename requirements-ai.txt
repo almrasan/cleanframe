@@ -1,0 +1,4 @@
+# Optional: LaMa AI inpainting on CPU.
+# Install with:  pip install -r requirements-ai.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build output
+build/
+dist/
+*.spec.bak
+packaging/cleanframe.ico
+
+# Test artefacts
+tests/.cleanframe_home/
+
+# Media and models (never commit videos or large weights)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.pt
+*.pth
+
+# Logs / editors / OS
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# local design previews
+.design-preview/
+
+# Test reports
+test-results/

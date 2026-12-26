@@ -1,0 +1,20 @@
+[project]
+name = "cleanframe"
+version = "0.1.0"
+description = "CleanFrame - Video Watermark Restoration Studio"
+requires-python = ">=3.12"
+
+[project.scripts]
+cleanframe = "cleanframe.app:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+qt_api = "pyside6"
+markers = [
+    "slow: takes more than a few seconds (deselect with -m \"not slow\")",
+    "model: needs PyTorch and the downloaded LaMa model; skipped otherwise",
+]
+filterwarnings = [
+    "ignore:`torch.jit.*` is deprecated:FutureWarning",
+]
