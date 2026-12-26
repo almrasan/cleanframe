@@ -121,13 +121,15 @@ def solid(name: str, color: str) -> QIcon:
     return icon(name, color, color, color)
 
 
+# Film frame with a "restored" sparkle; solid shapes so it stays legible at 16 px.
 _LOGO = (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
     f'<rect x="1" y="1" width="30" height="30" rx="8" fill="{C.ACCENT}"/>'
-    '<path d="M9 12V9h3M20 9h3v3M23 20v3h-3M12 23H9v-3" fill="none" stroke="#FFFFFF" '
-    'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'
-    '<path d="M13.5 16.5l2 2 4-5" fill="none" stroke="#FFFFFF" stroke-width="2.2" '
-    'stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    '<rect x="5" y="7" width="22" height="18" rx="3" fill="#FFFFFF"/>'
+    f'<path d="M7 10h2v3H7zM7 14.5h2v3H7zM7 19h2v3H7z'
+    f'M23 10h2v3h-2zM23 14.5h2v3h-2zM23 19h2v3h-2z" fill="{C.ACCENT}"/>'
+    f'<path d="M16 9Q16.9 15.1 23 16Q16.9 16.9 16 23Q15.1 16.9 9 16Q15.1 15.1 16 9z" '
+    f'transform="translate(16 16) scale(.9) translate(-16 -16)" fill="{C.ACCENT}"/></svg>'
 ).encode()
 
 
